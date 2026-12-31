@@ -1,0 +1,371 @@
+{
+ "version": 3,
+ "sids": {
+  "14637": {
+   "mod": "Mon, 23 Nov 2026 12:22:00 GMT",
+   "skipped": "open date not clear"
+  },
+  "14638": {
+   "mod": "Mon, 23 Nov 2026 12:24:46 GMT",
+   "skipped": "open date not clear"
+  },
+  "14639": {
+   "mod": "Mon, 23 Nov 2026 12:26:25 GMT",
+   "skipped": "open date not clear"
+  },
+  "14640": {
+   "mod": "Mon, 23 Nov 2026 12:27:39 GMT",
+   "skipped": "open date not clear"
+  },
+  "14641": {
+   "mod": "Mon, 30 Nov 2026 15:05:30 GMT",
+   "skipped": "fund house not clear"
+  },
+  "14642": {
+   "mod": "Wed, 02 Dec 2026 07:00:24 GMT",
+   "nfo": {
+    "name": "DSP CRISIL-IBX Financial Services 9 to 12 Months Debt Index Fund",
+    "house": "DSP Mutual Fund",
+    "open": "2026-12-07",
+    "close": "2026-12-09"
+   }
+  },
+  "14643": {
+   "mod": "Fri, 20 Nov 2026 08:27:30 GMT",
+   "nfo": {
+    "name": "Canara Robeco Arbitrage Fund",
+    "house": "Canara Robeco Mutual Fund",
+    "open": "2026-11-30",
+    "close": "2026-12-07"
+   }
+  },
+  "14644": {
+   "mod": "Fri, 20 Nov 2026 07:24:40 GMT",
+   "nfo": {
+    "name": "Shriram Large & Mid Cap Fund",
+    "house": "Shriram Mutual Fund",
+    "open": "2026-12-04",
+    "close": "2026-12-18"
+   }
+  },
+  "14645": {
+   "mod": "Wed, 02 Dec 2026 05:55:18 GMT",
+   "skipped": "scheme name not clear []"
+  },
+  "14646": {
+   "mod": "Wed, 02 Dec 2026 05:50:40 GMT",
+   "skipped": "fund house not clear"
+  },
+  "14647": {
+   "mod": "Wed, 02 Dec 2026 05:45:38 GMT",
+   "skipped": "fund house not clear"
+  },
+  "14648": {
+   "mod": "Wed, 25 Nov 2026 08:23:55 GMT",
+   "nfo": {
+    "name": "Axis Nifty LargeMidcap 250 Index Fund",
+    "house": "Axis Mutual Fund",
+    "open": "2026-11-27",
+    "close": "2026-12-11"
+   }
+  },
+  "14649": {
+   "mod": "Tue, 01 Dec 2026 16:32:08 GMT",
+   "nfo": {
+    "name": "quant Diversified Equity All Cap Active FOF",
+    "house": "quant Mutual Fund",
+    "open": "2026-12-04",
+    "close": "2026-12-14"
+   }
+  },
+  "14650": {
+   "mod": "Fri, 27 Nov 2026 04:51:19 GMT",
+   "nfo": {
+    "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VD (93 Days)",
+    "house": "Aditya Birla Sun Life Mutual Fund",
+    "open": "2026-12-01",
+    "close": "2026-12-08"
+   }
+  },
+  "14651": {
+   "mod": "Mon, 30 Nov 2026 11:18:41 GMT",
+   "nfo": {
+    "name": "Nippon India Nifty India Defence ETF",
+    "house": "Nippon India Mutual Fund",
+    "open": "2026-12-03",
+    "close": "2026-12-17"
+   }
+  },
+  "14652": {
+   "mod": "Mon, 30 Nov 2026 11:52:51 GMT",
+   "nfo": {
+    "name": "Nippon India Nifty India Defence Index Fund",
+    "house": "Nippon India Mutual Fund",
+    "open": "2026-12-03",
+    "close": "2026-12-17"
+   }
+  },
+  "14653": {
+   "mod": "Mon, 07 Dec 2026 11:33:12 GMT",
+   "nfo": {
+    "name": "Tata Nifty Metal Index Fund",
+    "house": "Tata Mutual Fund",
+    "open": "2026-12-10",
+    "close": "2026-12-24"
+   }
+  },
+  "14654": {
+   "mod": "Wed, 02 Dec 2026 07:41:40 GMT",
+   "nfo": {
+    "name": "Kotak Fixed Maturity Plan Series 337",
+    "house": "Kotak Mahindra Mutual Fund",
+    "open": "2026-12-07",
+    "close": "2026-12-09"
+   }
+  },
+  "14655": {
+   "mod": "Wed, 02 Dec 2026 07:59:03 GMT",
+   "skipped": "scheme name not clear []"
+  },
+  "14656": {
+   "mod": "Fri, 04 Dec 2026 10:45:16 GMT",
+   "skipped": "scheme name not clear []"
+  },
+  "14657": {
+   "mod": "Wed, 09 Dec 2026 04:27:52 GMT",
+   "nfo": {
+    "name": "DSP Contra Fund",
+    "house": "DSP Mutual Fund",
+    "open": "2026-12-11",
+    "close": "2026-12-24"
+   }
+  },
+  "14658": {
+   "mod": "Fri, 04 Dec 2026 05:34:18 GMT",
+   "skipped": "scheme name not clear []"
+  },
+  "14659": {
+   "mod": "Fri, 04 Dec 2026 05:35:18 GMT",
+   "skipped": "scheme name not clear []"
+  },
+  "14660": {
+   "mod": "Mon, 07 Dec 2026 17:11:15 GMT",
+   "skipped": "scheme name not clear []"
+  },
+  "14661": {
+   "mod": "Fri, 04 Dec 2026 11:02:59 GMT",
+   "nfo": {
+    "name": "Invesco India Nifty IT ETF",
+    "house": "Invesco Mutual Fund",
+    "open": "2026-12-09",
+    "close": "2026-12-17"
+   }
+  },
+  "14662": {
+   "mod": "Mon, 07 Dec 2026 10:05:35 GMT",
+   "skipped": "open date not clear"
+  },
+  "14663": {
+   "mod": "Mon, 07 Dec 2026 10:11:26 GMT",
+   "nfo": {
+    "name": "Mirae Asset MSCI India Capital Markets Select ETF FOF",
+    "house": "Mirae Asset Mutual Fund",
+    "open": "2026-12-08",
+    "close": "2026-12-22"
+   }
+  },
+  "14664": {
+   "mod": "Tue, 08 Dec 2026 06:44:19 GMT",
+   "nfo": {
+    "name": "Aditya Birla Sun Life Fixed Maturity Plan-Series VE (90 Days)",
+    "house": "Aditya Birla Sun Life Mutual Fund",
+    "open": "2026-12-10",
+    "close": "2026-12-15"
+   }
+  },
+  "14665": {
+   "mod": "Wed, 09 Dec 2026 12:04:02 GMT",
+   "nfo": {
+    "name": "Bandhan Nifty India Defence Index Fund",
+    "house": "Bandhan Mutual Fund",
+    "open": "2026-12-14",
+    "close": "2026-12-28"
+   }
+  },
+  "14666": {
+   "mod": "Wed, 09 Dec 2026 05:26:00 GMT",
+   "nfo": {
+    "name": "SBI MSCI India ETF",
+    "house": "SBI Mutual Fund",
+    "open": "2026-12-15",
+    "close": "2026-12-18"
+   }
+  },
+  "14667": {
+   "mod": "Tue, 08 Dec 2026 13:50:25 GMT",
+   "nfo": {
+    "name": "Axis Nifty MidSmallcap 400 Index Fund",
+    "house": "Axis Mutual Fund",
+    "open": "2026-12-14",
+    "close": "2026-12-28"
+   }
+  },
+  "14668": {
+   "mod": "Tue, 22 Dec 2026 11:38:28 GMT",
+   "nfo": {
+    "name": "Tata Fixed Maturity Plan Series 62 Scheme A (85 days)",
+    "house": "Tata Mutual Fund",
+    "open": "2026-12-14",
+    "close": "2026-12-16"
+   }
+  },
+  "14669": {
+   "mod": "Wed, 09 Dec 2026 10:17:32 GMT",
+   "nfo": {
+    "name": "Edelweiss BSE Midcap 150 Momentum 30 ETF",
+    "house": "Edelweiss Mutual Fund",
+    "open": "2026-12-14",
+    "close": "2026-12-28"
+   }
+  },
+  "14670": {
+   "mod": "Mon, 14 Dec 2026 10:51:14 GMT",
+   "nfo": {
+    "name": "Bandhan Fixed Maturity Plan (FMP) - Series 222 (77 days)",
+    "house": "Bandhan Mutual Fund",
+    "open": "2026-12-18",
+    "close": "2026-12-22"
+   }
+  },
+  "14671": {
+   "mod": "Fri, 18 Dec 2026 06:58:59 GMT",
+   "nfo": {
+    "name": "Mirae Asset Nifty NBFC ETF",
+    "house": "Mirae Asset Mutual Fund",
+    "open": "2026-12-18",
+    "close": "2026-12-24"
+   }
+  },
+  "14672": {
+   "mod": "Mon, 14 Dec 2026 05:52:19 GMT",
+   "nfo": {
+    "name": "quant Money Market Fund",
+    "house": "quant Mutual Fund",
+    "open": "2026-12-16",
+    "close": "2026-12-30"
+   }
+  },
+  "14673": {
+   "mod": "Mon, 14 Dec 2026 10:31:41 GMT",
+   "nfo": {
+    "name": "Canara Robeco Innovation Fund",
+    "house": "Canara Robeco Mutual Fund",
+    "open": "2027-01-08",
+    "close": "2027-01-22"
+   }
+  },
+  "14674": {
+   "mod": "Mon, 14 Dec 2026 10:56:37 GMT",
+   "nfo": {
+    "name": "Tata Fixed Maturity Plan Series 62 Scheme B (171 days)",
+    "house": "Tata Mutual Fund",
+    "open": "2026-12-17",
+    "close": "2026-12-21"
+   }
+  },
+  "14675": {
+   "mod": "Tue, 15 Dec 2026 10:08:48 GMT",
+   "nfo": {
+    "name": "Motilal Oswal Nifty Energy Index Fund",
+    "house": "Motilal Oswal Mutual Fund",
+    "open": "2026-12-22",
+    "close": "2026-12-31"
+   }
+  },
+  "14677": {
+   "mod": "Wed, 16 Dec 2026 12:07:14 GMT",
+   "nfo": {
+    "name": "HDFC BSE Capital Markets ETF",
+    "house": "HDFC Mutual Fund",
+    "open": "2026-12-24",
+    "close": "2027-01-04"
+   }
+  },
+  "14678": {
+   "mod": "Tue, 29 Dec 2026 05:34:05 GMT",
+   "nfo": {
+    "name": "Bank of India Aggressive Hybrid Active FOF",
+    "house": "Bank of India Mutual Fund",
+    "open": "2027-01-07",
+    "close": "2027-01-21"
+   }
+  },
+  "14680": {
+   "mod": "Wed, 23 Dec 2026 14:15:56 GMT",
+   "nfo": {
+    "name": "SBI MSCI India ETF FOF",
+    "house": "SBI Mutual Fund",
+    "open": "2027-01-01",
+    "close": "2027-01-14"
+   }
+  },
+  "14682": {
+   "mod": "Mon, 28 Dec 2026 04:30:20 GMT",
+   "nfo": {
+    "name": "Mahindra Manulife Money Market Fund",
+    "house": "Mahindra Manulife Mutual Fund",
+    "open": "2027-01-01",
+    "close": "2027-01-06"
+   }
+  },
+  "14683": {
+   "mod": "Mon, 28 Dec 2026 06:48:32 GMT",
+   "nfo": {
+    "name": "Nippon India Financial Services Debt Fund",
+    "house": "Nippon India Mutual Fund",
+    "open": "2027-01-04",
+    "close": "2027-01-18"
+   }
+  },
+  "14684": {
+   "mod": "Mon, 28 Dec 2026 07:58:50 GMT",
+   "nfo": {
+    "name": "Kotak Defence Fund",
+    "house": "Kotak Mahindra Mutual Fund",
+    "open": "2027-01-13",
+    "close": "2027-01-27"
+   }
+  },
+  "14685": {
+   "mod": "Mon, 28 Dec 2026 12:10:03 GMT",
+   "skipped": "open date not clear"
+  },
+  "14686": {
+   "mod": "Wed, 30 Dec 2026 11:33:31 GMT",
+   "nfo": {
+    "name": "Zerodha CASE Liquid Fund",
+    "house": "Zerodha CASE Mutual Fund",
+    "open": "2027-01-04",
+    "close": "2027-01-18"
+   }
+  },
+  "14688": {
+   "mod": "Wed, 30 Dec 2026 15:22:30 GMT",
+   "nfo": {
+    "name": "Kotak Nifty FMCG Index Fund",
+    "house": "Kotak Mahindra Mutual Fund",
+    "open": "2027-01-04",
+    "close": "2027-01-18"
+   }
+  },
+  "14689": {
+   "mod": "Thu, 31 Dec 2026 09:48:50 GMT",
+   "nfo": {
+    "name": "Edelweiss BSE Smallcap 500 Momentum 50 Index Fund",
+    "house": "Edelweiss Mutual Fund",
+    "open": "2027-01-11",
+    "close": "2027-01-25"
+   }
+  }
+ }
+}

@@ -24,11 +24,15 @@ jobs:
           python-version: "3.13"
       - name: Refresh from AMFI
         run: python tools/update-data.py
+      - name: Refresh NFO list
+        id: nfo
+        continue-on-error: true
+        run: pip install -q pypdf==7.4.2 && python tools/update-nfo.py
       - name: Save changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data tools/sif-history.json
+          git add data tools/sif-history.json tools/nfo-sids.json
           git diff --cached --quiet || (git commit -m "NAVs as of $(python -c "import json;print(json.load(open('data/funds-index.json'))['asOf'])")" && git push)
       - name: Prepare pages
         run: mkdir _site && cp -r data _site/
@@ -38,3 +42,6 @@ jobs:
           path: _site
       - id: deploy
         uses: actions/deploy-pages@v5
+      - name: Report an NFO problem
+        if: steps.nfo.outcome == 'failure'
+        run: echo "NAVs were updated, but the NFO list was not. See the step 'Refresh NFO list'." && exit 1
