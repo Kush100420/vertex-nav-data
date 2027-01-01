@@ -3,6 +3,8 @@ on:
   schedule:            # UTC. AMFI's file is complete late in the evening, India time
     - cron: "17 21 * * *"   # 2:47 am India
     - cron: "23 2 * * *"    # 7:53 am India: second try, also picks up late NAVs
+    - cron: "48 6 * * *"    # 12:18 pm India: GitHub can skip or delay a timed run, so there are spare ones
+    - cron: "11 19 * * *"   # 12:41 am India
   workflow_dispatch:
 permissions:
   contents: write
