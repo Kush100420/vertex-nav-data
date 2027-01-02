@@ -1,6 +1,6 @@
 {
  "source": "AMFI NFO list and scheme information documents",
- "asOf": "2027-01-01",
+ "asOf": "2027-01-02",
  "s": [
   {
    "id": 14677,
@@ -71,6 +71,15 @@
    "house": "Canara Robeco Mutual Fund",
    "open": "2027-01-08",
    "close": "2027-01-22",
+   "cat": "",
+   "src": "sid"
+  },
+  {
+   "id": 14691,
+   "name": "AXIS FIXED MATURITY PLAN - SERIES 133 (364 Days)",
+   "house": "Axis Mutual Fund",
+   "open": "2027-01-11",
+   "close": "2027-01-13",
    "cat": "",
    "src": "sid"
   },
